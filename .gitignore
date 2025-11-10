@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+.local.properties
+
+# Logs
+*.log
+
+# APK
+*.apk
+*.ap_
+*.aab
+
+# Google services (if private)
+# google-services.json

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/login">
+
+    <!-- פרגמנט התחברות -->
+    <fragment
+        android:id="@+id/login"
+        android:name="com.example.beastbuddy.fragments.Login"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/register" />
+        <action
+            android:id="@+id/action_login_to_homePage"
+            app:destination="@id/homePage" />
+    </fragment>
+
+    <!-- פרגמנט הרשמה -->
+    <fragment
+        android:id="@+id/register"
+        android:name="com.example.beastbuddy.fragments.Register"
+        android:label="Register"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_register_to_login"
+            app:destination="@id/login" />
+    </fragment>
+
+    <!-- פרגמנט דף הבית -->
+    <fragment
+        android:id="@+id/homePage"
+        android:name="com.example.beastbuddy.fragments.HomePage"
+        android:label="Home Page"
+        tools:layout="@layout/fragment_home_page">
+        <action
+            android:id="@+id/action_homePage_to_userPage"
+            app:destination="@id/userPage" />
+        <action
+            android:id="@+id/action_homePage_to_animalListFragment"
+            app:destination="@id/animalListFragment" />
+    </fragment>
+
+    <!-- פרגמנט משתמש -->
+    <fragment
+        android:id="@+id/userPage"
+        android:name="com.example.beastbuddy.fragments.UserPage"
+        android:label="User Page"
+        tools:layout="@layout/fragment_user_page" />
+
+    <!-- פרגמנט רשימת חיות -->
+    <fragment
+        android:id="@+id/animalListFragment"
+        android:name="com.example.beastbuddy.fragments.AnimalListFragment"
+        android:label="Animal List"
+        tools:layout="@layout/fragment_animal_list">
+        <action
+            android:id="@+id/action_animalListFragment_to_animalDetailsFragment"
+            app:destination="@id/animalDetailsFragment" />
+    </fragment>
+
+    <!-- פרגמנט פרטי חיה -->
+    <fragment
+        android:id="@+id/animalDetailsFragment"
+        android:name="com.example.beastbuddy.fragments.AnimalDetailsFragment"
+        android:label="Animal Details"
+        tools:layout="@layout/fragment_animal_details" />
+
+</navigation>
